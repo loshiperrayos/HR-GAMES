@@ -1,0 +1,9 @@
+{
+  "name": "hr-games-netlify",
+  "version": "1.1.0",
+  "private": true,
+  "description": "HR Games with Discord login and Bond MCP OAuth connection",
+  "dependencies": {
+    "@netlify/blobs": "^10.0.0"
+  }
+}
